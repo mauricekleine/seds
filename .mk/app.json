@@ -1,6 +1,6 @@
 {
   "template": "mauricekleine/app-template",
-  "template_sha": "d44f201a7b2f5336305747121ca2c580e9ecceb1",
+  "template_sha": "43d7e069d0d0bd3306bc58f42f82c0a6553362b4",
   "target": "cloudflare",
   "name": "seds",
   "url": "https://sedsngo.org",
